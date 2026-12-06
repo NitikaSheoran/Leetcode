@@ -17,9 +17,7 @@ class Solution {
                     int temp = nums[i];
                     nums[i] = nums[n-1];
                     nums[n-1] = temp;
-                }
-
-                else if(nums[0] != nums[n-1]){
+                }else if(nums[0] != nums[n-1]){
                     int temp = nums[0];
                     nums[0] = nums[n-1];
                     nums[n-1] = temp;
