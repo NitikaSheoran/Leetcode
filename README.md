@@ -600,6 +600,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3897-maximum-value-of-concatenated-binary-segments](https://github.com/NitikaSheoran/Leetcode/tree/master/3897-maximum-value-of-concatenated-binary-segments) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/NitikaSheoran/Leetcode/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/NitikaSheoran/Leetcode/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
+| [3979-maximum-valid-pair-sum](https://github.com/NitikaSheoran/Leetcode/tree/master/3979-maximum-valid-pair-sum) |
 | [4034-minimum-bishop-moves-to-reach-target](https://github.com/NitikaSheoran/Leetcode/tree/master/4034-minimum-bishop-moves-to-reach-target) |
 | [4035-maximum-valid-split-positions-i](https://github.com/NitikaSheoran/Leetcode/tree/master/4035-maximum-valid-split-positions-i) |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/NitikaSheoran/Leetcode/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
@@ -1317,6 +1318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2778-sum-of-squares-of-special-elements](https://github.com/NitikaSheoran/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3880-minimum-absolute-difference-between-two-values](https://github.com/NitikaSheoran/Leetcode/tree/master/3880-minimum-absolute-difference-between-two-values) |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/NitikaSheoran/Leetcode/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
+| [3979-maximum-valid-pair-sum](https://github.com/NitikaSheoran/Leetcode/tree/master/3979-maximum-valid-pair-sum) |
 | [4035-maximum-valid-split-positions-i](https://github.com/NitikaSheoran/Leetcode/tree/master/4035-maximum-valid-split-positions-i) |
 ## Number Theory
 |  |
