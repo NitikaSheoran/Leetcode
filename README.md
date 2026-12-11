@@ -340,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3894-traffic-signal-color](https://github.com/NitikaSheoran/Leetcode/tree/master/3894-traffic-signal-color) |
 | [3913-sort-vowels-by-frequency](https://github.com/NitikaSheoran/Leetcode/tree/master/3913-sort-vowels-by-frequency) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/NitikaSheoran/Leetcode/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
+| [3983-subsequence-after-one-replacement](https://github.com/NitikaSheoran/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 | [4006-count-valid-prefixes](https://github.com/NitikaSheoran/Leetcode/tree/master/4006-count-valid-prefixes) |
 ## Stack
 |  |
@@ -869,6 +870,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2707-merge-two-2d-arrays-by-summing-values](https://github.com/NitikaSheoran/Leetcode/tree/master/2707-merge-two-2d-arrays-by-summing-values) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/NitikaSheoran/Leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/NitikaSheoran/Leetcode/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
+| [3983-subsequence-after-one-replacement](https://github.com/NitikaSheoran/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
